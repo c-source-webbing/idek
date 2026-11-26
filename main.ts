@@ -25,14 +25,14 @@ forever(function () {
         animation.runImageAnimation(
         Pedro,
         assets.animation`myAnim1`,
-        200,
+        100,
         true
         )
     } else if (Pedro.vx > 0) {
         animation.runImageAnimation(
         Pedro,
         assets.animation`myAnim`,
-        200,
+        100,
         true
         )
     } else {
