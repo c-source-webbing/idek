@@ -1,0 +1,48 @@
+{
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMTPzMzMzMzM/MxMzMzMzMzExERERERMzMTEREREREzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMw==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Finish Line"
+    },
+    "image4": {
+        "data": "hwQQABAAAAD//////////////////////////////////////////////x////////////H///////8f//////////8RERER////HxERERH//////////////////////////////////////////////////////////////////////////w==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Finish line"
+    },
+    "image1": {
+        "data": "hwQNABAAAAAA8P//AAAAAPD/zP//AAAA8P/P7/7v/gD////v9E7kD//P/P/uTuT////8v0Hu/v//////T35n///87+5EfmcP8M//7kR/Zw/w//z/////AAD//P8AAAAAAAD/DwAAAAAAAP8AAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Pedro"
+    },
+    "anim2": {
+        "namespace": "myAnimations",
+        "id": "anim2",
+        "mimeType": "application/mkcd-animation",
+        "data": "YzgwMDEwMDAxMDAwMDEwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA=",
+        "displayName": "myAnim0"
+    },
+    "anim3": {
+        "namespace": "myAnimations",
+        "id": "anim3",
+        "mimeType": "application/mkcd-animation",
+        "data": "YzgwMDBkMDAxMDAwMDMwMDAwMDBmMGZmZmYwMDAwMDBmZmZmZmZmZjBmMDBmZmNmZmZmZmZmMDBmMGNmZmZjZmZmZmZmZmNjZmZjZmZjY2ZmZmZmZmZmZWZmY2ZmY2YwZmZlZWZmZmZmZjBmZjBlZmZlZmJlZWZmMDBmMDQ0MWY0ZWZlMDAwMDRmNDRlNGZmMGYwMGYwZWZlZWVlMGYwMDAwN2Y3NzRlZTQwMDAwZjA3N2U3NDQwZTAwMDA2ZjY2ZWZmZTAwMDAwMGZmZmZmZjAwMDAwMDAwZjBmZjAwMDAwMDAwMDAwMDAwMDAwMDAwZjBmZmZmMGYwMDAwZjBmZmZmZmZmZjAwZjBmZmZjZmZmZjBmZjBmZmZjZmZmY2ZmZmZjZmZjZmZjY2ZmZmNmZmZmZWZmZmZmY2MwZmZmZWZmZWZmZmZmZjAwZmZlZWJmZWZmZTBmZjA0ZmY0ZTFlNDBmMDBmMDQ0ZTRmZWZmMDAwMGZmZWU0NGZlMDAwMGYwNzc0ZWU0MGYwMGYwNmZmNmVlZmYwZjAwZmZmZmZmZmZmZjAwMDBmZjBmMDBmZjAwMDAwMDAwMDAwMDAwMDAwMGYwZmZmZjBmMDAwMGYwZmZmZmZmZmYwMGYwZmZmY2ZmZmYwZmYwZmZmY2ZmZmNmZmZmY2ZmY2ZmY2NmZmZjZmZmZmVmZmZmZmNjMGZmZmVmZmVmZmZmZmZmMGZmZWViZmVmZmUwZmYwNGZmNGUxZTRmZjAwZjA0NDQ0ZmVmZjAwMDBmZmVlZWU0NDA0MDBmMDc3Nzc0ZWU0MDBmMDZmNjZmNmVlMGYwMGZmZmZmZmZmZmYwMDAwZmYwZjAwZmYwMA==",
+        "displayName": "myAnim1"
+    },
+    "anim1": {
+        "namespace": "myAnimations",
+        "id": "anim1",
+        "mimeType": "application/mkcd-animation",
+        "data": "YzgwMDBkMDAxMDAwMDIwMDAwMDAwMDAwMDAwMDAwMDBmZmZmZmYwMDAwZjBmZmZmZmZmZjAwMDBmZmZmZmZmY2ZmMDBmZmZmZmNmZmZjZmZmMGZjY2ZmY2ZmY2NmZmNmZmNmZmVmZmZmZmZmZmZmZmZmZWVmZjBmZmZlZWJmZWZmZTBmMDBlZmU0ZjE0NGZmMDBmMGZmZWU0NGY0MDAwMGYwNGVlNGZlMGYwMDAwZWY0NDdlZjcwMDAwZmZlZmZlNjZmZjAwZjBmZmZmZmZmZjBmMDBmMDBmMDBmZjBmMDAwMGYwZmZmZjAwMDAwMGZmZmZmZmZmMGYwMGYwZmZmZmNmZmYwZmYwZmZjZmZmY2ZmZjAwY2ZmZmNjZmZjZmZjZmZjY2ZmZmZmZWZmZmZmZmZmZmZlZmZlZmZmMGVmZmVmYmVlZmYwMGYwNGUxZTRmZjQwMDAwZmZlZjQ0NDQwZjAwMDBlZmVlZWVmZjAwMDBlMDQ0N2U3NzBmMDAwMDRlZTQ3N2Y3MDAwMGYwZWU2ZjY2MGYwMDAwZjBmZmZmMGYwMDAwMDBmMGZmMDAwMDAw",
+        "displayName": "myAnim"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
